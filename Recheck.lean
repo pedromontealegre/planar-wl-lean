@@ -1,6 +1,6 @@
 import Lean.Replay
 
-/-! Desde `lean/`, ejecutar `lake env lean --run Recheck.lean`.
+/-! Desde la raíz del proyecto, ejecutar `lake env lean --run Recheck.lean`.
 Lean lee los objetos en orden de importación. Se reconstruye la biblioteca
 módulo a módulo sobre las dependencias externas. -/
 
